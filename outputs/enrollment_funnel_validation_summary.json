@@ -1,0 +1,119 @@
+{
+  "total_verified_public_records": 80754,
+  "dataset_counts": {
+    "uci_higher_ed_students": 4424,
+    "hillstrom_multichannel_campaigns": 64000,
+    "uci_web_landing_sessions": 12330
+  },
+  "dataset_sha256": {
+    "uci_students.zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "hillstrom.csv": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+    "uci_shoppers.zip": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14"
+  },
+  "program_modalities": [
+    {
+      "modality": "Immersion_Daytime",
+      "total_students": 3941,
+      "first_choice_applicants": 2580,
+      "first_choice_share_pct": 65.47,
+      "persisted_or_graduated": 2727,
+      "persistence_rate_pct": 69.2,
+      "graduated_count": 2008,
+      "graduation_rate_pct": 50.95,
+      "avg_age_at_enrollment": 22.04,
+      "scholarship_share_pct": 26.26
+    },
+    {
+      "modality": "Online_Flexible_Evening",
+      "total_students": 483,
+      "first_choice_applicants": 446,
+      "first_choice_share_pct": 92.34,
+      "persisted_or_graduated": 276,
+      "persistence_rate_pct": 57.14,
+      "graduated_count": 201,
+      "graduation_rate_pct": 41.61,
+      "avg_age_at_enrollment": 33.28,
+      "scholarship_share_pct": 13.25
+    }
+  ],
+  "ab_testing_highlights": {
+    "Email_Nurture_vs_Holdout_Inquiry_Rate": {
+      "experiment_name": "Email_Nurture_vs_Holdout_Inquiry_Rate",
+      "rate_treatment": 0.167049,
+      "rate_control": 0.106167,
+      "abs_diff_pp": 6.0882,
+      "rel_lift_pct": 57.35,
+      "z_stat": 20.5101,
+      "p_value": 0.0,
+      "ci95_low_pp": 5.5439,
+      "ci95_high_pp": 6.6325,
+      "holm_adjusted_p": 0.0,
+      "significant_alpha_05": true
+    },
+    "Info_Session_Content_Landing_Page_App_Rate": {
+      "experiment_name": "Info_Session_Content_Landing_Page_App_Rate",
+      "rate_treatment": 0.232991,
+      "rate_control": 0.133519,
+      "abs_diff_pp": 9.9472,
+      "rel_lift_pct": 74.5,
+      "z_stat": 12.5125,
+      "p_value": 0.0,
+      "ci95_low_pp": 8.1958,
+      "ci95_high_pp": 11.6987,
+      "holm_adjusted_p": 0.0,
+      "significant_alpha_05": true
+    },
+    "Career_Outcome_Messaging_vs_Holdout_Enrollment": {
+      "experiment_name": "Career_Outcome_Messaging_vs_Holdout_Enrollment",
+      "rate_treatment": 0.012531,
+      "rate_control": 0.005726,
+      "abs_diff_pp": 0.6805,
+      "rel_lift_pct": 118.84,
+      "z_stat": 7.3851,
+      "p_value": 1.5232259897857148e-13,
+      "ci95_low_pp": 0.5,
+      "ci95_high_pp": 0.861,
+      "holm_adjusted_p": 4.569677969357144e-13,
+      "significant_alpha_05": true
+    },
+    "Email_Nurture_vs_Holdout_Enrollment_Rate": {
+      "experiment_name": "Email_Nurture_vs_Holdout_Enrollment_Rate",
+      "rate_treatment": 0.010681,
+      "rate_control": 0.005726,
+      "abs_diff_pp": 0.4955,
+      "rel_lift_pct": 86.53,
+      "z_stat": 6.2438,
+      "p_value": 4.2716141734899793e-10,
+      "ci95_low_pp": 0.3548,
+      "ci95_high_pp": 0.6361,
+      "holm_adjusted_p": 8.543228346979959e-10,
+      "significant_alpha_05": true
+    },
+    "First_Choice_Program_Persistence_vs_Secondary": {
+      "experiment_name": "First_Choice_Program_Persistence_vs_Secondary",
+      "rate_treatment": 0.652016,
+      "rate_control": 0.736767,
+      "abs_diff_pp": -8.4751,
+      "rel_lift_pct": -11.5,
+      "z_stat": -5.6126,
+      "p_value": 1.992885545476497e-08,
+      "ci95_low_pp": -11.3404,
+      "ci95_high_pp": -5.6098,
+      "holm_adjusted_p": 1.992885545476497e-08,
+      "significant_alpha_05": true
+    }
+  },
+  "budget_optimization": {
+    "total_budget_usd": "480000.00",
+    "budget_conservation_drift_usd": "0.00",
+    "baseline_applications": 1908.0,
+    "projected_applications": 1955.46,
+    "incremental_applications": 47.46,
+    "projected_application_lift_pct": 2.49,
+    "baseline_blended_cpa_usd": 251.57,
+    "optimized_blended_cpa_usd": 245.47,
+    "cpa_reduction_pct": 2.43
+  },
+  "tracking_audit_total_flags": 570,
+  "sql_integrity_check": "ok"
+}

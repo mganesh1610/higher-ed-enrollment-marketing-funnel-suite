@@ -1,0 +1,18 @@
+program_family,modality,cohort_size,retained_count,persistence_rate_pct,graduated_count,graduation_rate_pct,avg_admission_grade
+Clinical & Nursing Education,Immersion_Daytime,766,648,84.6,548,71.54,127.26
+Business & Organizational Management,Immersion_Daytime,380,246,64.74,138,36.32,122.83
+Community & Social Services,Immersion_Daytime,355,290,81.69,248,69.86,125.58
+Health & Allied Sciences,Immersion_Daytime,337,247,73.29,172,51.04,131.17
+Journalism & Digital Content,Immersion_Daytime,331,230,69.49,196,59.21,127.96
+Executive & Online Management (Evening),Online_Flexible_Evening,268,132,49.25,78,29.1,130.24
+Marketing & Strategic Comms,Immersion_Daytime,268,173,64.55,125,46.64,121.46
+Public & Global Engagement,Immersion_Daytime,252,156,61.9,115,45.63,121.57
+Communications & Media Studies,Immersion_Daytime,226,175,77.43,133,58.85,128.89
+Adult & Continuing Education (Evening),Online_Flexible_Evening,215,144,66.98,123,57.21,122.18
+Digital Media & Learning Design,Immersion_Daytime,215,133,61.86,96,44.65,136.16
+Applied Sciences & Sustainability,Immersion_Daytime,210,124,59.05,87,41.43,132.76
+Early Childhood & Basic Education,Immersion_Daytime,192,107,55.73,57,29.69,123.16
+Engineering & Analytics,Immersion_Daytime,170,78,45.88,14,8.24,126.4
+Interdisciplinary Leadership,Immersion_Daytime,141,63,44.68,42,29.79,132.41
+Allied Health Leadership,Immersion_Daytime,86,53,61.63,36,41.86,123.09
+Education & Instructional Tech,Immersion_Daytime,12,4,33.33,1,8.33,118.56

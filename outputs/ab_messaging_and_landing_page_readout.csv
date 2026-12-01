@@ -1,0 +1,6 @@
+experiment_name,rate_treatment,rate_control,abs_diff_pp,rel_lift_pct,z_stat,p_value,ci95_low_pp,ci95_high_pp,holm_adjusted_p,significant_alpha_05
+Email_Nurture_vs_Holdout_Inquiry_Rate,0.167049,0.106167,6.0882,57.35,20.5101,0.0,5.5439,6.6325,0.0,True
+Info_Session_Content_Landing_Page_App_Rate,0.232991,0.133519,9.9472,74.5,12.5125,0.0,8.1958,11.6987,0.0,True
+Career_Outcome_Messaging_vs_Holdout_Enrollment,0.012531,0.005726,0.6805,118.84,7.3851,1.5232259897857148e-13,0.5,0.861,4.569677969357144e-13,True
+Email_Nurture_vs_Holdout_Enrollment_Rate,0.010681,0.005726,0.4955,86.53,6.2438,4.2716141734899793e-10,0.3548,0.6361,8.543228346979959e-10,True
+First_Choice_Program_Persistence_vs_Secondary,0.652016,0.736767,-8.4751,-11.5,-5.6126,1.992885545476497e-08,-11.3404,-5.6098,1.992885545476497e-08,True

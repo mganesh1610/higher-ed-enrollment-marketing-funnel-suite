@@ -1,0 +1,5 @@
+channel_group,sessions,engaged_leads,baseline_applications,app_cvr_pct,baseline_budget_usd,optimized_budget_usd,budget_shift_usd,projected_applications,incremental_applications,baseline_cpa_usd,optimized_cpa_usd
+Paid_Search,6364,5396,1109,17.43,255145.54,276149.59,21004.05,1174.0,65.0,230.07,235.22
+Email_Nurture,3121,2381,345,11.05,113288.05,73637.23,-39650.82,253.0,-92.0,328.37,291.06
+Paid_Social,1744,1391,341,19.55,72118.76,104572.20,32453.44,445.59,104.59,211.49,234.68
+Organic_Web_Referral,1101,733,113,10.26,39447.65,25640.98,-13806.67,82.87,-30.13,349.09,309.43

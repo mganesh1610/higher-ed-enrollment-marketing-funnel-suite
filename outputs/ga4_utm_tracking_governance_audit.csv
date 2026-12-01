@@ -1,0 +1,5 @@
+audit_rule,flagged_records,severity,remediation
+Zero_Duration_Application_Tag_Fire,13,High,Enforce GTM form-submit listener wait and server-side GA4 measurement validation
+Bounce_Exceeds_Exit_Instrumentation_Drift,175,Medium,Deduplicate redundant GA4 page_view tags on single-page program landing templates
+High_Intent_Info_Page_Dropoff,258,High,Trigger 24-hour advising follow-up email and simplified RFI modal on exit intent
+Untagged_High_Bounce_Referral_Traffic,124,Medium,Standardize UTM source/medium/campaign taxonomy across partner agencies and social posts
